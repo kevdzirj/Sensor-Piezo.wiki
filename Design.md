@@ -10,7 +10,7 @@ pinMode(piezo, OUTPUT);
 Serial.beg 
 ```
 
-I then used digitalWrite() to set the trigger pin to high then low, which enables there to be a pulse transmitted.  I then set the echo pin to high to and used the pulseIn() function to get the amount of time in microseconds of the time the the wave took to leave the sensor and hit the object and go back to the sensor.  I then divided this time by 2 and converted it to centimeters by using the speed of sound constant.
+I then used digitalWrite() to set the trigger pin to high then low, which enables there to be a pulse transmitted.  I then set the echo pin to high to and used the pulseIn() function to get the amount of time in microseconds of the time the wave took to leave the sensor and hit the object and go back to the sensor.  I then divided this time by 2 and converted it to centimeters by using the speed of sound constant to get the distance from the sensor to the object being detected.
 
 ```
 digitalWrite(trgPin, HIGH); 
@@ -20,7 +20,7 @@ microsecond = pulseIn(echPin, HIGH);
 centimeter= ((microsecond/2)*.03436); 
 ```
 
-Next, I use different if statements to give different ranges an object can be.  Different tones of the piezo are put in the different if statements.  Different tones are given off at different if statements.
+Next, I use different if statements to give different ranges for the object to be detected in.  Different tones of the piezo are then put in different if statements with different delays.  Different tones are given off at different if statements.
 
 ```
 if (centimeter < 25 && centimeter > 0) { 
@@ -44,6 +44,10 @@ if (centimeter < 25 && centimeter > 0) {
   noTone(piezo);
 }
 ```
-A light is also kept on when distance between 0 and 75cm is detected, and it is turned off when an object is not detected in this range.
-
+A light is also kept on when distance between 0 and 75cm is detected, and it is turned off when an object is not detected as shown in the else statement.
+```
+else { 
+digitalWrite(green,LOW); 
+} 
+```
 
