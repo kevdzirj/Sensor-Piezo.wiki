@@ -1,7 +1,5 @@
-This will describe what I clearly have done.
+For this project, I created all of the variables and set each pinMode() to the correct input or output.  
 
-For this project, I created all of the variables and set each pinMode() to the correct input and output.  
+In the void loop, I was not fully sure how to start, but after reading about how sensors work, I learned that I needed to set the trig pins to high then to low, which enables a pulse to be transmitted from the sensor to enable the sensor to start working.  I also read about a way to measure the wave time, which gave me the pulseIn() function.  
 
-In the void loop, I was not fully sure how to start, but after meeting about how to start the sensor I learned that I needed to set the trip pins to high then to low.  I also read about a way to measure the wave time, which gave me the pulseIn() function.  
-
-I realized that in order to get different tones into different distance ranges, I would need to add different if statements, which would need the green pin to be turned on (to light up the light) and the tone, which incorporated different frequencies and delays to give different sounds from the piezo.  I then used an else statement to turn off the led.  
+I realized that in order to get different tones into different distance ranges, I would need to add different if statements, which would set the green pin to high, which would turn on the LED.  In these if statements, I also use the tone and delay function.  In the functions, I incorporate different frequencies and delay times in order to get different sounds from the piezo.  I then use an else statement to turn off the led when the object is not in the set range of distance.
