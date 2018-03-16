@@ -1,1 +1,1 @@
-For my midterm in ECE 387, I use an Arduino Uno to connect to an HC-SR04 Ultrasonic Sensor.  This sensor detects an object's distance, lights an LED when distance is detected, and gives off different piezo tones when the object is in different distance ranges.
+For my midterm in ECE 387, I use an Arduino Uno to connect to an HC-SR04 Ultrasonic Sensor.  This sensor detects an object's distance, lights an LED when distance is detected, and gives off different tones through a piezo when the object is in different distance ranges.
